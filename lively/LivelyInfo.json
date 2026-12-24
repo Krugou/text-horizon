@@ -1,0 +1,14 @@
+{
+  "AppVersion": "2.0.7.4",
+  "Title": "Text Horizon",
+  "Thumbnail": "thumbnail.png",
+  "Preview": "thumbnail.png",
+  "Desc": "Your recent GitHub commits, or a few quiet lines, drifting slowly across a matte black screen. Hover a line to pause and read it.",
+  "Author": "Krugou",
+  "License": "",
+  "Contact": "https://github.com/Krugou/text-horizon",
+  "Type": 1,
+  "FileName": "index.html",
+  "Arguments": "--pause-event true",
+  "IsAbsolutePath": false
+}

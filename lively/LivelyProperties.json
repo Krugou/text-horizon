@@ -1,0 +1,50 @@
+{
+  "githubUsername": {
+    "type": "textbox",
+    "text": "GitHub username (empty shows your own lines)",
+    "value": ""
+  },
+  "customLines": {
+    "type": "textbox",
+    "text": "Your own lines, separated by |",
+    "value": ""
+  },
+  "scrollSpeed": {
+    "type": "slider",
+    "text": "Scroll speed",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "value": 30
+  },
+  "lineDensity": {
+    "type": "slider",
+    "text": "Line density",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "value": 40
+  },
+  "fontSize": {
+    "type": "slider",
+    "text": "Font size",
+    "min": 10,
+    "max": 40,
+    "step": 1,
+    "value": 17
+  },
+  "opacity": {
+    "type": "slider",
+    "text": "Text opacity",
+    "min": 5,
+    "max": 100,
+    "step": 1,
+    "value": 60
+  },
+  "colorTheme": {
+    "type": "dropdown",
+    "text": "Color theme",
+    "value": 0,
+    "items": ["Monochrome", "Phosphor green", "Dim amber"]
+  }
+}
